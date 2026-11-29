@@ -1,0 +1,10 @@
+{
+  "n_paired_trials": 5,
+  "mean_predicate_mm": 17.5244,
+  "mean_prototype_mm": 11.6728,
+  "descriptive_reduction_percent": 33.39115747186779,
+  "motion_paired_t_one_sided_recomputed": 0.007567283457816973,
+  "fluid_dispersion_paired_t_two_sided": 0.5339964169097114,
+  "lig_additive_anova_power_p": 0.9239024339518405,
+  "lig_additive_anova_speed_p": 0.0002587917139713921
+}
